@@ -14,8 +14,8 @@ rep('<h1>🎄 Together Portrait</h1>','<h1>🍺 Thunder Mug Christmas</h1>')
 rep("<p>Can't all be home for the holidays? Make one family picture together, one face at a time.</p>",
     "<p>Can't be home for the holidays? Grab a seat in the booth and raise a mug, one face at a time.</p>")
 rep('  <a class="homelink" href="../grinch-mugshot/">← All festive apps</a>\n','')
-rep('<script type="module">',"""<script>window.TP = { settings: [{ id: 'pub', name: '🍺 Christmas pub night' }], sizes: [2, 4],
-  kids: { pub: { 2: 0, 4: 0 } }, title: 'Thunder Mugs Christmas 2026' };</script>
+rep('<script type="module">',"""<script>window.TP = { settings: [{ id: 'hug', name: '🍺 Arms around' }, { id: 'cheers', name: '🍻 Cheers!' }], sizes: [2, 4],
+  kids: { hug: { 2: 0, 4: 0 }, cheers: { 2: 0, 4: 0 } }, title: 'Thunder Mugs Christmas 2026' };</script>
 <script type="module">""",)
 rep("' – Together Portrait'","' – Thunder Mug Christmas'")
 open('index.html','w').write(s)
